@@ -1,42 +1,45 @@
 # Mathematical Section Skills
-AI-assisted section planning and revision skills for mathematical research papers
 
-The skills prioritize the section's specific question or task, the narrative of the entire section, and detailed paragraph design before drafting or revising the text. Mathematical claims, assumptions, and required derivations are preserved.
+AI-assisted section design, paragraph planning, and revision for mathematical research papers.
+
+The skills prioritize each section's specific question or task, its narrative, and detailed paragraph design before drafting, while preserving mathematical claims, assumptions, and required derivations.
 
 ## Getting started — read the user guide first
 
-1. Download the [English user guide](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/Mathematical_Section_Skills_EN.html) or the [Japanese user guide (日本語ガイド)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/Mathematical_Section_Skills_JA.html) and open the downloaded HTML file in your web browser.
-2. Download and install the three Skill ZIP files individually in a compatible AI environment.
-3. Follow the guide, which provides step-by-step instructions and ready-to-copy prompts for both manual and automatic revision. Provide the editable manuscript source and any necessary dependencies.
+Download a guide ZIP in your preferred language, extract it, and open the main HTML file in your web browser.
 
-## Three skills
+- [English user guide](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/Mathematical_Section_Skills_Guide_EN_v9.10.zip)
+- [Japanese user guide (日本語)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/Mathematical_Section_Skills_Guide_JA_v9.10.zip)
+- [Chinese user guide (中文)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/Mathematical_Section_Skills_Guide_ZH_v9.10.zip)
 
-- **Mathematical Section Planning (Stages 1–4):** Develops and critically reviews the section structure and paragraph plan before editing.
-- **Mathematical Section Revision (Stages 5–6):** Implements the plan and checks mathematical correctness, readability, and English style.
-- **Mathematical Section Cycle:** Coordinates the complete planning, revision, review, and repair process.
+The guides provide step-by-step instructions and ready-to-copy prompts. Follow the guide to install the required Skill ZIP files individually in a compatible AI environment. Provide the editable manuscript source and any necessary dependencies.
 
-## Two modes of use
+## Five skills — v9.10
 
-- **Manual mode:** The author reviews each result and uses the prompts in the guide to proceed to the next stage.
-- **Automatic mode:** A single request initiates the complete revision cycle for one or multiple sections, with a Standard Cycle or an Independent Review Cycle when the required independent reviewers are available.
+The first two skills address paper-level organization and section design. The remaining three support detailed planning and revision of individual sections.
+
+- **[Mathematical Paper Reconstruction](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/mathematical-paper-reconstruction.zip):** Reconsiders the overall organization of the manuscript.
+- **[Mathematical Paper Section Design](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/mathematical-paper-section-design.zip):** Designs the roles and structure of individual sections.
+- **[Mathematical Section Planning](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/mathematical-section-planning.zip):** Develops and critically reviews detailed paragraph plans.
+- **[Mathematical Section Revision](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/mathematical-section-revision.zip):** Implements the plans and checks mathematical correctness, readability, and English style.
+- **[Mathematical Section Cycle](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/mathematical-section-cycle.zip):** Coordinates section planning, revision, review, and repair.
+
+## Two modes of section revision
+
+- **Manual mode:** The author reviews each result and controls the next step.
+- **Automatic mode:** The Cycle skill coordinates revision of one or multiple sections, using a Standard Cycle or an Independent Review Cycle when the required independent reviewers are available.
 
 The skills also include dedicated rules for revising the Abstract, Introduction, and Conclusion.
 
-## Downloads — v9.3
+## Downloads
 
-**User guides — start here**
+[Mathematical Section Skills v9.10 — Release page](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/tag/v9.10)
 
-- [English user guide (HTML)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/Mathematical_Section_Skills_EN.html)
-- [Japanese user guide (HTML)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/Mathematical_Section_Skills_JA.html)
-
-**Skill packages**
-
-- [mathematical-section-planning.zip](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/mathematical-section-planning.zip)
-- [mathematical-section-revision.zip](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/mathematical-section-revision.zip)
-- [mathematical-section-cycle.zip](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.3/mathematical-section-cycle.zip)
-
-[Mathematical Section Skills v9.3 — Release page](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/tag/v9.3)
+All five Skill packages and three user guides are available through the links above.
 
 ## Previous releases
 
-Earlier versions, as they become available, can be found on the [Releases page](https://github.com/hmasahito10/Mathematical-Section-Skills/releases) for reproducibility and reference.
+- [v9.3](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/tag/v9.3)
+- [All releases](https://github.com/hmasahito10/Mathematical-Section-Skills/releases)
+
+Earlier versions remain available for reproducibility and reference.
