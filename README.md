@@ -35,7 +35,9 @@ The skills also include dedicated rules for revising the Abstract, Introduction,
 
 [Mathematical Section Skills v9.10 — Release page](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/tag/v9.10)
 
-All five Skill packages and three user guides are available through the links above.
+[Download the complete package (ZIP)](https://github.com/hmasahito10/Mathematical-Section-Skills/releases/download/v9.10/Mathematical_Section_Skills_v9.10_Complete_JA_EN_ZH.zip) — all five Skill packages and three user guides in one archive. Extract the archive first, then follow the user guide.
+
+Individual packages and guides are also available through the links above.
 
 ## Previous releases
 
